@@ -1,0 +1,14 @@
+{
+	"id": "kittycord.kittycord-candy",
+	"name": "Kittycord Candy",
+	"description": "Pastel pink gingham & pixel Hello Kitty light theme for Unbound Android.",
+	"authors": [
+		{
+			"name": "Kittycord",
+			"id": "000000000000000000"
+		}
+	],
+	"version": "1.4.0",
+	"icon": "PaintPaletteIcon",
+	"main": "bundle.json"
+}

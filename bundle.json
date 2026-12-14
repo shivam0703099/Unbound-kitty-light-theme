@@ -1,0 +1,769 @@
+{
+	"type": "light",
+	"background": {
+		"url": "https://YOUR_HOSTED_URL/background.jpg",
+		"blur": 1,
+		"opacity": 0.24
+	},
+	"semantic": {
+		"BACKGROUND_BASE_LOWEST": {
+			"type": "color",
+			"value": "#ffdbe9"
+		},
+		"BACKGROUND_BASE_LOWER": {
+			"type": "color",
+			"value": "#ffe6f0"
+		},
+		"BACKGROUND_BASE_LOW": {
+			"type": "color",
+			"value": "#ffeff5"
+		},
+		"BACKGROUND_PRIMARY": {
+			"type": "color",
+			"value": "#fff6fa"
+		},
+		"BACKGROUND_SECONDARY": {
+			"type": "color",
+			"value": "#ffeff5"
+		},
+		"BACKGROUND_SECONDARY_ALT": {
+			"type": "color",
+			"value": "#ffe6f0"
+		},
+		"BACKGROUND_TERTIARY": {
+			"type": "color",
+			"value": "#ffdbe9"
+		},
+		"BACKGROUND_FLOATING": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"BACKGROUND_NESTED_FLOATING": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"BACKGROUND_MOBILE_PRIMARY": {
+			"type": "color",
+			"value": "#fff6fa"
+		},
+		"BACKGROUND_MOBILE_SECONDARY": {
+			"type": "color",
+			"value": "#ffeff5"
+		},
+		"BACKGROUND_ACCENT": {
+			"type": "color",
+			"value": "#ffe3ee"
+		},
+		"BACKGROUND_SURFACE_HIGH": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"BACKGROUND_SURFACE_HIGHER": {
+			"type": "color",
+			"value": "#ffe3ee"
+		},
+		"BACKGROUND_SURFACE_HIGHEST": {
+			"type": "color",
+			"value": "#ffd3e5"
+		},
+		"CHANNEL_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#fff6fa"
+		},
+		"CHAT_BACKGROUND": {
+			"type": "color",
+			"value": "#fff6fa"
+		},
+		"MOBILE_TYPING_INDICATOR_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#fff6fa"
+		},
+		"MOBILE_CHATINPUT_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"MOBILE_CHATINPUT_BORDER_DEFAULT": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"MOBILE_ACTIONSHEET_BACKGROUND": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"MOBILE_FLOATINGBAR_BACKGROUND": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"MOBILE_FLOATING_ACCESSORY_BORDER": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"MODAL_BACKGROUND": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"MODAL_FOOTER_BACKGROUND": {
+			"type": "color",
+			"value": "#ffeff5"
+		},
+		"EMBED_BACKGROUND": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"CARD_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"CARD_SECONDARY_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffeff5"
+		},
+		"BACKGROUND_CODE": {
+			"type": "color",
+			"value": "#ffe3ee"
+		},
+		"USER_PROFILE_CONTAINER_BACKGROUND": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"CUSTOM_STATUS_BUBBLE_BG": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"INPUT_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"INPUT_BORDER_DEFAULT": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"TABLEROW_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"GUILD_FOLDER_BACKGROUND": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"MOBILE_GUILDBAR_ICON_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"BORDER_SUBTLE": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"BORDER_FAINT": {
+			"type": "color",
+			"value": "#f2b6ce",
+			"opacity": 0.65
+		},
+		"STANDALONE_CHANNEL_HEADER_BORDER": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"SPINE_DEFAULT": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"BACKGROUND_MODIFIER_HOVER": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.08
+		},
+		"BACKGROUND_MODIFIER_ACTIVE": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.13
+		},
+		"BACKGROUND_MODIFIER_SELECTED": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.16
+		},
+		"BACKGROUND_MODIFIER_ACCENT": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.16
+		},
+		"BACKGROUND_MESSAGE_HOVER": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.05
+		},
+		"BACKGROUND_MESSAGE_HIGHLIGHT": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.1
+		},
+		"MESSAGE_MENTIONED_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.1
+		},
+		"HEADER_PRIMARY": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"HEADER_SECONDARY": {
+			"type": "color",
+			"value": "#69324c"
+		},
+		"TEXT_STRONG": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"MOBILE_TEXT_HEADING_PRIMARY": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"USER_PROFILE_ABOUT_ME_HEADING_TEXT": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"TEXT_DEFAULT": {
+			"type": "color",
+			"value": "#2e1421"
+		},
+		"TEXT_NORMAL": {
+			"type": "color",
+			"value": "#2e1421"
+		},
+		"TEXT_CODE": {
+			"type": "color",
+			"value": "#2e1421"
+		},
+		"TEXT_MUTED": {
+			"type": "color",
+			"value": "#7d415d"
+		},
+		"INPUT_PLACEHOLDER_TEXT_DEFAULT": {
+			"type": "color",
+			"value": "#7d415d"
+		},
+		"TEXT_LINK": {
+			"type": "color",
+			"value": "#a64376"
+		},
+		"TEXT_POSITIVE": {
+			"type": "color",
+			"value": "#137a4b"
+		},
+		"CHANNELS_DEFAULT": {
+			"type": "color",
+			"value": "#7d415d"
+		},
+		"CHANNEL_ICON": {
+			"type": "color",
+			"value": "#7d415d"
+		},
+		"REDESIGN_CHANNEL_NAME_TEXT": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"REDESIGN_CHANNEL_NAME_MUTED_TEXT": {
+			"type": "color",
+			"value": "#a36c86"
+		},
+		"INTERACTIVE_NORMAL": {
+			"type": "color",
+			"value": "#69324c"
+		},
+		"INTERACTIVE_HOVER": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"INTERACTIVE_ACTIVE": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"INTERACTIVE_TEXT_ACTIVE": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"INTERACTIVE_MUTED": {
+			"type": "color",
+			"value": "#a36c86"
+		},
+		"ICON_DEFAULT": {
+			"type": "color",
+			"value": "#69324c"
+		},
+		"ICON_MUTED": {
+			"type": "color",
+			"value": "#7d415d"
+		},
+		"CHAT_INPUT_ICON_DEFAULT_TINT": {
+			"type": "color",
+			"value": "#69324c"
+		},
+		"MOBILE_HEADER_ICON_DEFAULT": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"MOBILE_GUILDBAR_ICON_DEFAULT": {
+			"type": "color",
+			"value": "#69324c"
+		},
+		"TABLEROW_ICON_COLOR_DEFAULT": {
+			"type": "color",
+			"value": "#69324c"
+		},
+		"BACKGROUND_BRAND": {
+			"type": "color",
+			"value": "#b55184"
+		},
+		"CONTROL_PRIMARY_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#b55184"
+		},
+		"CONTROL_PRIMARY_TEXT_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"CONTROL_SECONDARY_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffe3ee"
+		},
+		"CONTROL_SECONDARY_TEXT_DEFAULT": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"SWITCH_BACKGROUND_SELECTED_DEFAULT": {
+			"type": "color",
+			"value": "#b55184"
+		},
+		"SWITCH_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"SWITCH_BORDER_DEFAULT": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"SWITCH_THUMB_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"CHECKBOX_BACKGROUND_SELECTED_DEFAULT": {
+			"type": "color",
+			"value": "#b55184"
+		},
+		"CHECKBOX_ICON_ACTIVE": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"MENTION_BACKGROUND": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.14
+		},
+		"MENTION_FOREGROUND": {
+			"type": "color",
+			"value": "#a64376"
+		},
+		"REACTION_BACKGROUND_DEFAULT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"REACTION_BORDER_DEFAULT": {
+			"type": "color",
+			"value": "#f2b6ce"
+		},
+		"REACTION_TEXT_DEFAULT": {
+			"type": "color",
+			"value": "#69324c"
+		},
+		"REACTION_BACKGROUND_REACTED_DEFAULT": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.15
+		},
+		"REACTION_BORDER_REACTED_DEFAULT": {
+			"type": "color",
+			"value": "#b55184"
+		},
+		"REACTION_TEXT_REACTED_DEFAULT": {
+			"type": "color",
+			"value": "#a64376"
+		},
+		"BADGE_PRIMARY_BACKGROUND": {
+			"type": "color",
+			"value": "#b55184"
+		},
+		"BADGE_PRIMARY_TEXT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"BADGE_SECONDARY_BACKGROUND": {
+			"type": "color",
+			"value": "#ffe3ee"
+		},
+		"BADGE_SECONDARY_TEXT": {
+			"type": "color",
+			"value": "#1f0c15"
+		},
+		"BADGE_NOTIFICATION_BACKGROUND": {
+			"type": "color",
+			"value": "#b55184"
+		},
+		"BADGE_NOTIFICATION_TEXT": {
+			"type": "color",
+			"value": "#ffffff"
+		},
+		"MOBILE_CHAT_NEW_MESSAGE_BORDER": {
+			"type": "color",
+			"value": "#b55184",
+			"opacity": 0.55
+		},
+		"MOBILE_CHAT_NEW_MESSAGE_TEXT": {
+			"type": "color",
+			"value": "#a64376"
+		},
+		"INFO_HELP_FOREGROUND": {
+			"type": "color",
+			"value": "#a64376"
+		},
+		"FOCUS_PRIMARY": {
+			"type": "color",
+			"value": "#b55184"
+		}
+	},
+	"raw": {
+		"BLURPLE_1": "#f7e6ec",
+		"BLURPLE_10": "#ecc9d8",
+		"BLURPLE_100": "#000000",
+		"BLURPLE_11": "#eac6d6",
+		"BLURPLE_12": "#e9c3d4",
+		"BLURPLE_13": "#e8bfd1",
+		"BLURPLE_14": "#e7bdd0",
+		"BLURPLE_15": "#e6bacd",
+		"BLURPLE_16": "#e4b7cc",
+		"BLURPLE_17": "#e3b4c9",
+		"BLURPLE_18": "#e2b0c7",
+		"BLURPLE_19": "#e1aec5",
+		"BLURPLE_2": "#f6e3e9",
+		"BLURPLE_20": "#e0aac3",
+		"BLURPLE_21": "#dea7c0",
+		"BLURPLE_22": "#dda4bf",
+		"BLURPLE_23": "#dca1bc",
+		"BLURPLE_24": "#db9eba",
+		"BLURPLE_25": "#da9bb8",
+		"BLURPLE_26": "#d998b6",
+		"BLURPLE_27": "#d795b3",
+		"BLURPLE_28": "#d692b2",
+		"BLURPLE_29": "#d48faf",
+		"BLURPLE_3": "#f4dfe7",
+		"BLURPLE_30": "#d38cad",
+		"BLURPLE_31": "#d189ab",
+		"BLURPLE_32": "#cf86a9",
+		"BLURPLE_33": "#ce83a7",
+		"BLURPLE_34": "#cc80a4",
+		"BLURPLE_35": "#cb7ea3",
+		"BLURPLE_36": "#ca7ba0",
+		"BLURPLE_37": "#c8779e",
+		"BLURPLE_38": "#c7749c",
+		"BLURPLE_39": "#c5729b",
+		"BLURPLE_4": "#f3dce5",
+		"BLURPLE_40": "#c46f98",
+		"BLURPLE_41": "#c26c96",
+		"BLURPLE_42": "#c16994",
+		"BLURPLE_43": "#bf6691",
+		"BLURPLE_44": "#be628f",
+		"BLURPLE_45": "#bc608e",
+		"BLURPLE_46": "#bb5d8c",
+		"BLURPLE_47": "#b95a8a",
+		"BLURPLE_48": "#b85788",
+		"BLURPLE_49": "#b65486",
+		"BLURPLE_5": "#f2d9e2",
+		"BLURPLE_50": "#b55184",
+		"BLURPLE_51": "#b14f81",
+		"BLURPLE_52": "#ac4e7e",
+		"BLURPLE_53": "#a84c7b",
+		"BLURPLE_54": "#a44b78",
+		"BLURPLE_55": "#a04975",
+		"BLURPLE_56": "#9c4873",
+		"BLURPLE_57": "#994771",
+		"BLURPLE_58": "#94456e",
+		"BLURPLE_59": "#90446b",
+		"BLURPLE_6": "#f0d6e1",
+		"BLURPLE_60": "#8d4269",
+		"BLURPLE_61": "#894066",
+		"BLURPLE_62": "#853f63",
+		"BLURPLE_63": "#823d61",
+		"BLURPLE_64": "#7e3b5e",
+		"BLURPLE_65": "#7a3a5c",
+		"BLURPLE_66": "#773859",
+		"BLURPLE_67": "#733657",
+		"BLURPLE_68": "#703554",
+		"BLURPLE_69": "#6c3352",
+		"BLURPLE_7": "#efd3de",
+		"BLURPLE_70": "#69314f",
+		"BLURPLE_71": "#66304d",
+		"BLURPLE_72": "#622e4a",
+		"BLURPLE_73": "#5f2c48",
+		"BLURPLE_74": "#5c2b46",
+		"BLURPLE_75": "#592943",
+		"BLURPLE_76": "#552741",
+		"BLURPLE_77": "#52263f",
+		"BLURPLE_78": "#4f253d",
+		"BLURPLE_79": "#4c233a",
+		"BLURPLE_8": "#eecfdc",
+		"BLURPLE_80": "#492138",
+		"BLURPLE_81": "#462035",
+		"BLURPLE_82": "#431e33",
+		"BLURPLE_83": "#3f1c31",
+		"BLURPLE_84": "#3d1a2e",
+		"BLURPLE_85": "#3a1a2d",
+		"BLURPLE_86": "#37182a",
+		"BLURPLE_87": "#341628",
+		"BLURPLE_88": "#311426",
+		"BLURPLE_89": "#2e1323",
+		"BLURPLE_9": "#edcdda",
+		"BLURPLE_90": "#2b1222",
+		"BLURPLE_91": "#29101f",
+		"BLURPLE_92": "#260f1d",
+		"BLURPLE_93": "#230d1b",
+		"BLURPLE_94": "#200c18",
+		"BLURPLE_95": "#1c0a15",
+		"BLURPLE_96": "#180813",
+		"BLURPLE_97": "#14060f",
+		"BLURPLE_98": "#0e050a",
+		"BLURPLE_99": "#060205",
+		"BRAND_100": "#fcf6f7",
+		"BRAND_130": "#f9eff2",
+		"BRAND_160": "#f6e6ea",
+		"BRAND_200": "#f2dce2",
+		"BRAND_230": "#efd1da",
+		"BRAND_260": "#ffd2e4",
+		"BRAND_300": "#e5b8c6",
+		"BRAND_330": "#dca4b7",
+		"BRAND_345": "#d696ad",
+		"BRAND_360": "#e37aad",
+		"BRAND_400": "#c67397",
+		"BRAND_430": "#c16991",
+		"BRAND_460": "#bc5e8a",
+		"BRAND_500": "#b55184",
+		"BRAND_530": "#a54a78",
+		"BRAND_560": "#a13f72",
+		"BRAND_600": "#8d2c61",
+		"BRAND_630": "#6b2f4d",
+		"BRAND_660": "#5e2943",
+		"BRAND_700": "#492033",
+		"BRAND_730": "#441e30",
+		"BRAND_760": "#3e1c2c",
+		"BRAND_800": "#371826",
+		"BRAND_830": "#2a121d",
+		"BRAND_860": "#1b0c12",
+		"BRAND_900": "#090406",
+		"NEUTRAL_1": "#ffffff",
+		"NEUTRAL_10": "#e1d7de",
+		"NEUTRAL_100": "#000000",
+		"NEUTRAL_11": "#ddd4db",
+		"NEUTRAL_12": "#d9d0d8",
+		"NEUTRAL_13": "#d6ccd5",
+		"NEUTRAL_14": "#d2c8d1",
+		"NEUTRAL_15": "#cec5ce",
+		"NEUTRAL_16": "#cac1ca",
+		"NEUTRAL_17": "#c7bdc7",
+		"NEUTRAL_18": "#c3b9c3",
+		"NEUTRAL_19": "#bfb6c0",
+		"NEUTRAL_2": "#fff6fa",
+		"NEUTRAL_20": "#bbb2bc",
+		"NEUTRAL_21": "#b8aeb9",
+		"NEUTRAL_22": "#b4abb6",
+		"NEUTRAL_23": "#b0a7b2",
+		"NEUTRAL_24": "#ada3af",
+		"NEUTRAL_25": "#a9a0ab",
+		"NEUTRAL_26": "#a59ca8",
+		"NEUTRAL_27": "#a299a5",
+		"NEUTRAL_28": "#9e96a1",
+		"NEUTRAL_29": "#9b939e",
+		"NEUTRAL_3": "#fcf1f7",
+		"NEUTRAL_30": "#978f9b",
+		"NEUTRAL_31": "#948c97",
+		"NEUTRAL_32": "#908894",
+		"NEUTRAL_33": "#8d8591",
+		"NEUTRAL_34": "#89818d",
+		"NEUTRAL_35": "#867e8a",
+		"NEUTRAL_36": "#827a87",
+		"NEUTRAL_37": "#7f7783",
+		"NEUTRAL_38": "#7b7380",
+		"NEUTRAL_39": "#78707d",
+		"NEUTRAL_4": "#f8eef3",
+		"NEUTRAL_40": "#756d7a",
+		"NEUTRAL_41": "#716976",
+		"NEUTRAL_42": "#6e6673",
+		"NEUTRAL_43": "#6b6370",
+		"NEUTRAL_44": "#675f6d",
+		"NEUTRAL_45": "#645c6a",
+		"NEUTRAL_46": "#615967",
+		"NEUTRAL_47": "#5e5663",
+		"NEUTRAL_48": "#5a5260",
+		"NEUTRAL_49": "#574f5d",
+		"NEUTRAL_5": "#f4eaf0",
+		"NEUTRAL_50": "#544c5a",
+		"NEUTRAL_51": "#524a58",
+		"NEUTRAL_52": "#514a56",
+		"NEUTRAL_53": "#4f4855",
+		"NEUTRAL_54": "#4e4753",
+		"NEUTRAL_55": "#4c4551",
+		"NEUTRAL_56": "#4b444f",
+		"NEUTRAL_57": "#49424d",
+		"NEUTRAL_58": "#48404c",
+		"NEUTRAL_59": "#463f4a",
+		"NEUTRAL_6": "#f0e7ec",
+		"NEUTRAL_60": "#443d48",
+		"NEUTRAL_61": "#433c46",
+		"NEUTRAL_62": "#413a45",
+		"NEUTRAL_63": "#403943",
+		"NEUTRAL_64": "#3e3741",
+		"NEUTRAL_65": "#3d3641",
+		"NEUTRAL_66": "#3b343f",
+		"NEUTRAL_67": "#3a333d",
+		"NEUTRAL_68": "#39313b",
+		"NEUTRAL_69": "#37303a",
+		"NEUTRAL_7": "#ede3e9",
+		"NEUTRAL_70": "#362e38",
+		"NEUTRAL_71": "#342d36",
+		"NEUTRAL_72": "#332b35",
+		"NEUTRAL_73": "#312a33",
+		"NEUTRAL_74": "#302832",
+		"NEUTRAL_75": "#2e2730",
+		"NEUTRAL_76": "#2d252e",
+		"NEUTRAL_77": "#2c242d",
+		"NEUTRAL_78": "#2a232b",
+		"NEUTRAL_79": "#29212a",
+		"NEUTRAL_8": "#e9dfe5",
+		"NEUTRAL_80": "#272028",
+		"NEUTRAL_81": "#261e26",
+		"NEUTRAL_82": "#251d25",
+		"NEUTRAL_83": "#231c23",
+		"NEUTRAL_84": "#221a22",
+		"NEUTRAL_85": "#201920",
+		"NEUTRAL_86": "#1f171f",
+		"NEUTRAL_87": "#1e161d",
+		"NEUTRAL_88": "#1c151c",
+		"NEUTRAL_89": "#1b131a",
+		"NEUTRAL_9": "#e5dbe2",
+		"NEUTRAL_90": "#191219",
+		"NEUTRAL_91": "#181117",
+		"NEUTRAL_92": "#160f15",
+		"NEUTRAL_93": "#140d14",
+		"NEUTRAL_94": "#120c11",
+		"NEUTRAL_95": "#100a0f",
+		"NEUTRAL_96": "#0e080d",
+		"NEUTRAL_97": "#0b050a",
+		"NEUTRAL_98": "#080407",
+		"NEUTRAL_99": "#040103",
+		"OPACITY_1": "#9c939f05",
+		"OPACITY_12": "#9c939f1f",
+		"OPACITY_16": "#9c939f29",
+		"OPACITY_20": "#9c939f33",
+		"OPACITY_24": "#9c939f3d",
+		"OPACITY_28": "#9c939f47",
+		"OPACITY_32": "#9c939f52",
+		"OPACITY_36": "#9c939f5c",
+		"OPACITY_4": "#9c939f0a",
+		"OPACITY_40": "#9c939f66",
+		"OPACITY_44": "#9c939f70",
+		"OPACITY_48": "#9c939f7a",
+		"OPACITY_52": "#9c939f85",
+		"OPACITY_56": "#9c939f8f",
+		"OPACITY_60": "#9c939f99",
+		"OPACITY_64": "#9c939fa3",
+		"OPACITY_68": "#9c939fad",
+		"OPACITY_72": "#9c939fb8",
+		"OPACITY_76": "#9c939fc2",
+		"OPACITY_8": "#9c939f14",
+		"OPACITY_80": "#9c939fcc",
+		"OPACITY_84": "#9c939fd6",
+		"OPACITY_88": "#9c939fe0",
+		"OPACITY_92": "#9c939feb",
+		"OPACITY_96": "#9c939ff5",
+		"OPACITY_BLURPLE_1": "#b5518405",
+		"OPACITY_BLURPLE_12": "#b551841f",
+		"OPACITY_BLURPLE_16": "#b5518429",
+		"OPACITY_BLURPLE_20": "#b5518433",
+		"OPACITY_BLURPLE_24": "#b551843d",
+		"OPACITY_BLURPLE_28": "#b5518447",
+		"OPACITY_BLURPLE_32": "#b5518452",
+		"OPACITY_BLURPLE_36": "#b551845c",
+		"OPACITY_BLURPLE_4": "#b551840a",
+		"OPACITY_BLURPLE_40": "#b5518466",
+		"OPACITY_BLURPLE_44": "#b5518470",
+		"OPACITY_BLURPLE_48": "#b551847a",
+		"OPACITY_BLURPLE_52": "#b5518485",
+		"OPACITY_BLURPLE_56": "#b551848f",
+		"OPACITY_BLURPLE_60": "#b5518499",
+		"OPACITY_BLURPLE_64": "#b55184a3",
+		"OPACITY_BLURPLE_68": "#b55184ad",
+		"OPACITY_BLURPLE_72": "#b55184b8",
+		"OPACITY_BLURPLE_76": "#b55184c2",
+		"OPACITY_BLURPLE_8": "#b5518414",
+		"OPACITY_BLURPLE_80": "#b55184cc",
+		"OPACITY_BLURPLE_84": "#b55184d6",
+		"OPACITY_BLURPLE_88": "#b55184e0",
+		"OPACITY_BLURPLE_92": "#b55184eb",
+		"OPACITY_BLURPLE_96": "#b55184f5",
+		"PLUM_0": "#fef3f9",
+		"PLUM_1": "#f8eef3",
+		"PLUM_10": "#878091",
+		"PLUM_11": "#726b7c",
+		"PLUM_12": "#605a6a",
+		"PLUM_13": "#524c5b",
+		"PLUM_14": "#46404d",
+		"PLUM_15": "#3d3743",
+		"PLUM_16": "#362f3c",
+		"PLUM_17": "#312a36",
+		"PLUM_18": "#2b2430",
+		"PLUM_19": "#261f2a",
+		"PLUM_2": "#f1e8ee",
+		"PLUM_20": "#211a24",
+		"PLUM_21": "#1d1620",
+		"PLUM_22": "#1b131d",
+		"PLUM_23": "#171019",
+		"PLUM_24": "#130d15",
+		"PLUM_25": "#100a11",
+		"PLUM_26": "#0c060c",
+		"PLUM_3": "#e9e0e7",
+		"PLUM_4": "#e2d9e0",
+		"PLUM_5": "#d8d0d9",
+		"PLUM_6": "#ccc3ce",
+		"PLUM_7": "#bdb5c1",
+		"PLUM_8": "#ada5b4",
+		"PLUM_9": "#9a93a3",
+		"PRIMARY_100": "#fef3f8",
+		"PRIMARY_130": "#f7eef4",
+		"PRIMARY_160": "#f0e8ee",
+		"PRIMARY_200": "#e8e0e7",
+		"PRIMARY_230": "#e0d9e0",
+		"PRIMARY_260": "#d7d0d9",
+		"PRIMARY_300": "#cac4ce",
+		"PRIMARY_330": "#bbb5c1",
+		"PRIMARY_345": "#aba6b3",
+		"PRIMARY_360": "#9a97a4",
+		"PRIMARY_400": "#86808e",
+		"PRIMARY_430": "#726b78",
+		"PRIMARY_460": "#615a66",
+		"PRIMARY_500": "#534c58",
+		"PRIMARY_530": "#46404a",
+		"PRIMARY_560": "#3d3741",
+		"PRIMARY_600": "#363039",
+		"PRIMARY_630": "#302a32",
+		"PRIMARY_645": "#2d272f",
+		"PRIMARY_660": "#282129",
+		"PRIMARY_700": "#231c23",
+		"PRIMARY_730": "#1f181f",
+		"PRIMARY_760": "#1b141a",
+		"PRIMARY_800": "#150f15",
+		"PRIMARY_830": "#100a0e",
+		"PRIMARY_860": "#090408",
+		"PRIMARY_900": "#040102"
+	}
+}
